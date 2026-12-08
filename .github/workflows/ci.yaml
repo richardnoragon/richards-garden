@@ -23,5 +23,6 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      - run: npm audit --audit-level=low
       - run: npm test
       - run: npx quartz build --bundleInfo
